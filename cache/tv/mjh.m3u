@@ -125,11 +125,6 @@ https://i.mjh.nz/.r/aircrashinvestigations-fast.m3u8
 #EXTVLCOPT:http-referrer=
 https://i.mjh.nz/.r/betterhomesandgardens-fast.m3u8
 
-#EXTINF:-1 channel-id="mjh-per2_event-fast" tvg-id="mjh-per2_event-fast" tvg-logo="https://i.mjh.nz/.images/auto-per2_event-fast-fd8776.png" group-title="Au" , Horse Racing
-#EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
-#EXTVLCOPT:http-referrer=
-https://i.mjh.nz/.r/per2_event-fast.m3u8
-
 #EXTINF:-1 channel-id="mjh-cas33-fast" tvg-id="mjh-cas33-fast" tvg-logo="https://i.mjh.nz/.images/auto-cas33-fast-7aec74.png" group-title="Au" , The Yorkshire Vet
 #EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
 #EXTVLCOPT:http-referrer=
